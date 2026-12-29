@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShellBoost — Shizuku Utility & Gaming Tweaks</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Font: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #0D0F14;
+      color: #E2E8F0;
+    }
+    .glass-card {
+      background-color: #161922;
+      border: 1px solid #232836;
+      border-radius: 1.25rem;
+    }
+    .phone-frame {
+      background: #0A0C10;
+      border: 6px solid #232836;
+      border-radius: 2.25rem;
+      box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7);
+    }
+    .hero-glow {
+      background: radial-gradient(circle at 50% 0%, rgba(0, 230, 118, 0.12), transparent 60%);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-emerald-500/30 selection:text-emerald-200">
+
+  <!-- ========================================== -->
+  <!-- NAVBAR                                     -->
+  <!-- ========================================== -->
+  <header class="sticky top-0 z-40 bg-[#0D0F14]/85 backdrop-blur-md border-b border-[#232836]">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-xl bg-emerald-500/15 border border-emerald-500/40 flex items-center justify-center text-emerald-400 font-extrabold text-sm">
+          SB
+        </div>
+        <div>
+          <span class="block text-sm font-extrabold tracking-wide text-white leading-none">SHELLBOOST</span>
+          <span class="block text-[10px] font-medium text-sky-400 tracking-wider mt-0.5">NON-ROOT UTILITY</span>
+        </div>
+      </a>
+
+      <nav class="hidden sm:flex items-center gap-6 text-sm font-medium text-slate-300">
+        <a href="#preview" class="hover:text-emerald-400 transition">Tampilan</a>
+        <a href="#fitur" class="hover:text-emerald-400 transition">Fitur</a>
+        <a href="#cara-kerja" class="hover:text-emerald-400 transition">Cara Kerja</a>
+        <a href="#komunitas" class="hover:text-emerald-400 transition">Komunitas</a>
+      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-300 text-[11px] font-semibold">
+        <span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>
+        v1.0 Rilis
+      </span>
+    </div>
+  </header>
+
+  <!-- ========================================== -->
+  <!-- HERO SECTION                               -->
+  <!-- ========================================== -->
+  <section class="hero-glow relative overflow-hidden pt-16 pb-14 sm:pt-24 sm:pb-20 px-4 sm:px-6">
+    <div class="max-w-3xl mx-auto text-center">
+      <!-- Status Badge: Rilis v1.0 -->
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#161922] border border-emerald-500/30 text-xs font-semibold text-emerald-300 mb-6">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        Rilis Resmi: ShellBoost v1.0
+      </div>
+
+      <h1 class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight leading-tight">
+        Optimasi Android & Gaming Tweaks <span class="text-emerald-400">Tanpa Root</span>
+      </h1>
+
+      <p class="mt-5 text-sm sm:text-base text-slate-400 leading-relaxed max-w-2xl mx-auto">
+        <strong class="text-slate-200">ShellBoost</strong> adalah aplikasi utilitas Android modern berbasis <strong class="text-sky-400">Shizuku API</strong> yang membantu memantau performa perangkat secara real-time, membersihkan cache mendalam, dan menjalankan modul optimasi gaming dengan aman serta praktis.
+      </p>
+
+      <!-- Kartu Download APK v1.0 -->
+      <div class="mt-8 glass-card p-5 max-w-lg mx-auto text-center border-emerald-500/30 bg-emerald-500/5">
+        <div class="flex items-center justify-center gap-2 mb-1">
+          <span class="text-sm font-bold text-white">Unduh ShellBoost</span>
+          <span class="px-2 py-0.5 rounded-md bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 text-[11px] font-bold">v1.0</span>
+        </div>
+        <p class="text-xs text-slate-300 mt-1 leading-relaxed">
+          File: <code class="text-emerald-300 font-mono">shellbostv1.0.apk</code> &bull; Kompatibel Android 9+ (Non-Root / Shizuku)
+        </p>
+        <div class="mt-4 flex flex-col sm:flex-row items-center justify-center gap-3">
+          <a href="shellbostv1.0.apk" download="shellbostv1.0.apk"
+             class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-[#0D0F14] font-bold text-xs sm:text-sm transition shadow-lg shadow-emerald-500/20 active:scale-[0.98]">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download APK v1.0
+          </a>
+          <a href="#preview"
+             class="w-full sm:w-auto inline-flex items-center justify-center px-5 py-3 rounded-xl bg-[#161922] hover:bg-[#1E2330] border border-[#2D3446] text-slate-200 font-semibold text-xs sm:text-sm transition">
+            Lihat Tampilan Aplikasi
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================== -->
+  <!-- PREVIEW SCREENSHOT APK (HOME & MODULE)     -->
+  <!-- ========================================== -->
+  <section id="preview" class="py-14 sm:py-20 px-4 sm:px-6 border-t border-[#1C202C]">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-emerald-400">Preview Antarmuka</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-2">Tampilan Aplikasi ShellBoost</h2>
+        <p class="text-sm text-slate-400 mt-3 leading-relaxed">
+          Dirancang dengan antarmuka <span class="text-slate-200 font-medium">Dark Mode</span> yang bersih, ringan, dan nyaman dipandang di layar ponsel.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-3xl mx-auto">
+        <!-- Mockup 1: Halaman HOME -->
+        <div class="flex flex-col items-center">
+          <div class="phone-frame w-full max-w-[290px] overflow-hidden p-2">
+            <!-- Ganti src dengan file screenshot asli kamu: screenshot-home.png -->
+            <img
+              src="screenshot-home.png"
+              alt="Tampilan Halaman Home ShellBoost"
+              class="w-full h-auto rounded-[1.75rem] object-cover block"
+              onerror="this.onerror=null;this.src='https://placehold.co/360x740/161922/00E676?text=Screenshot+Halaman+HOME%0A(screenshot-home.png)';"
+            />
+          </div>
+          <div class="mt-5 text-center max-w-xs">
+            <span class="inline-block px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-[11px] font-bold uppercase tracking-wider mb-2">
+              Halaman Home
+            </span>
+            <h3 class="text-base font-bold text-white">Monitoring Real-Time & Diagnostik</h3>
+            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">
+              Menampilkan status Root, integrasi Shizuku, grafik progres live RAM, SDCard, dan CPU, serta informasi lengkap perangkat, GPU, dan baterai.
+            </p>
+          </div>
+        </div>
+
+        <!-- Mockup 2: Halaman MODULE -->
+        <div class="flex flex-col items-center">
+          <div class="phone-frame w-full max-w-[290px] overflow-hidden p-2">
+            <!-- Ganti src dengan file screenshot asli kamu: screenshot-module.png -->
+            <img
+              src="screenshot-module.png"
+              alt="Tampilan Halaman Module ShellBoost"
+              class="w-full h-auto rounded-[1.75rem] object-cover block"
+              onerror="this.onerror=null;this.src='https://placehold.co/360x740/161922/2979FF?text=Screenshot+Halaman+MODULE%0A(screenshot-module.png)';"
+            />
+          </div>
+          <div class="mt-5 text-center max-w-xs">
+            <span class="inline-block px-3 py-1 rounded-full bg-sky-500/10 border border-sky-500/30 text-sky-400 text-[11px] font-bold uppercase tracking-wider mb-2">
+              Halaman Module
+            </span>
+            <h3 class="text-base font-bold text-white">Module Dinamis & Toggle ON / OFF</h3>
+            <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">
+              Daftar modul gaming dan pembersih yang rapi dalam kategori dropdown, lengkap dengan tombol ON/OFF yang otomatis mengembalikan setelan default.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================== -->
+  <!-- FITUR & FUNGSI UTAMA                       -->
+  <!-- ========================================== -->
+  <section id="fitur" class="py-14 sm:py-20 px-4 sm:px-6 border-t border-[#1C202C] bg-[#0B0D12]">
+    <div class="max-w-5xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-sky-400">Fitur Unggulan</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-2">Apa Saja Fungsi ShellBoost?</h2>
+        <p class="text-sm text-slate-400 mt-3 leading-relaxed">
+          Seluruh fitur dijalankan melalui layanan sistem resmi Shizuku tanpa memerlukan akses root atau memodifikasi partisi sistem secara permanen.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- Fitur 1 -->
+        <div class="glass-card p-6 hover:border-emerald-500/40 transition">
+          <div class="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 font-bold text-sm mb-4">
+            01
+          </div>
+          <h3 class="text-base font-bold text-white">Monitoring Real-Time</h3>
+          <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+            Pantau penggunaan RAM, penyimpanan internal (SDCard), dan beban CPU secara langsung dengan pembaruan otomatis setiap detik.
+          </p>
+        </div>
+
+        <!-- Fitur 2 -->
+        <div class="glass-card p-6 hover:border-sky-500/40 transition">
+          <div class="w-10 h-10 rounded-xl bg-sky-500/10 border border-sky-500/30 flex items-center justify-center text-sky-400 font-bold text-sm mb-4">
+            02
+          </div>
+          <h3 class="text-base font-bold text-white">Gamez Boost & CPU Mode</h3>
+          <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+            Optimasi skala animasi, respons sentuhan seimbang, dan mode performa CPU yang dapat diaktifkan maupun dikembalikan ke default lewat satu tombol ON/OFF.
+          </p>
+        </div>
+
+        <!-- Fitur 3 -->
+        <div class="glass-card p-6 hover:border-blue-500/40 transition">
+          <div class="w-10 h-10 rounded-xl bg-blue-500/10 border border-blue-500/30 flex items-center justify-center text-blue-400 font-bold text-sm mb-4">
+            03
+          </div>
+          <h3 class="text-base font-bold text-white">Deep Clean Cache</h3>
+          <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+            Membersihkan cache aplikasi, file sampah sementara, serta menghentikan aplikasi latar belakang agar RAM lebih lega sebelum bermain game.
+          </p>
+        </div>
+
+        <!-- Fitur 4 -->
+        <div class="glass-card p-6 hover:border-purple-500/40 transition">
+          <div class="w-10 h-10 rounded-xl bg-purple-500/10 border border-purple-500/30 flex items-center justify-center text-purple-400 font-bold text-sm mb-4">
+            04
+          </div>
+          <h3 class="text-base font-bold text-white">Pembaruan Module Online</h3>
+          <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+            Terhubung ke database cloud sehingga daftar modul dan perbaikan dapat diperbarui secara langsung tanpa perlu memasang ulang file APK.
+          </p>
+        </div>
+
+        <!-- Fitur 5 -->
+        <div class="glass-card p-6 hover:border-amber-500/40 transition">
+          <div class="w-10 h-10 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400 font-bold text-sm mb-4">
+            05
+          </div>
+          <h3 class="text-base font-bold text-white">Info Perangkat & Baterai</h3>
+          <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+            Cek status Root, arsitektur CPU (ARM64/ARM32), versi OS, renderer GPU, kapasitas desain baterai (mAh), suhu, dan tegangan secara akurat.
+          </p>
+        </div>
+
+        <!-- Fitur 6 -->
+        <div class="glass-card p-6 hover:border-emerald-500/40 transition">
+          <div class="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400 font-bold text-sm mb-4">
+            06
+          </div>
+          <h3 class="text-base font-bold text-white">Aman & Tanpa Root</h3>
+          <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+            Dirancang khusus untuk pengguna Android non-root dengan perizinan transparan melalui Shizuku serta sistem kontrol keamanan server.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================== -->
+  <!-- CARA KERJA                                 -->
+  <!-- ========================================== -->
+  <section id="cara-kerja" class="py-14 sm:py-20 px-4 sm:px-6 border-t border-[#1C202C]">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold uppercase tracking-widest text-emerald-400">Alur Penggunaan</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-2">Sederhana dalam 3 Langkah</h2>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
+        <div class="glass-card p-5">
+          <span class="text-xs font-extrabold text-emerald-400">LANGKAH 1</span>
+          <h3 class="text-sm font-bold text-white mt-2">Aktifkan Shizuku</h3>
+          <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">
+            Jalankan layanan Shizuku di perangkat kamu melalui Wireless Debugging atau ADB komputer.
+          </p>
+        </div>
+        <div class="glass-card p-5">
+          <span class="text-xs font-extrabold text-sky-400">LANGKAH 2</span>
+          <h3 class="text-sm font-bold text-white mt-2">Berikan Izin ShellBoost</h3>
+          <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">
+            Buka ShellBoost dan izinkan akses Shizuku agar aplikasi dapat membaca serta menjalankan modul resmi sistem.
+          </p>
+        </div>
+        <div class="glass-card p-5">
+          <span class="text-xs font-extrabold text-amber-400">LANGKAH 3</span>
+          <h3 class="text-sm font-bold text-white mt-2">Pilih & Aktifkan Module</h3>
+          <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">
+            Masuk ke tab Module, pilih kategori yang diinginkan, lalu aktifkan fitur optimasi sesuai kebutuhan.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================== -->
+  <!-- KOMUNITAS & KONTAK                         -->
+  <!-- ========================================== -->
+  <section id="komunitas" class="py-14 px-4 sm:px-6 border-t border-[#1C202C] bg-[#0B0D12]">
+    <div class="max-w-3xl mx-auto glass-card p-6 sm:p-10 text-center">
+      <h2 class="text-xl sm:text-2xl font-extrabold text-white">Ikuti Perkembangan Rilis</h2>
+      <p class="text-xs sm:text-sm text-slate-400 mt-3 max-w-xl mx-auto leading-relaxed">
+        Dapatkan kabar terbaru seputar progres pengembangan, pembaruan modul, dan pengumuman rilis perdana <strong class="text-white">ShellBoost</strong> melalui saluran resmi WhatsApp <strong class="text-emerald-400">&lt;\ZALLMA CODE/&gt;</strong>.
+      </p>
+      <div class="mt-6 flex flex-col sm:flex-row items-center justify-center gap-3">
+        <a href="https://whatsapp.com/channel/0029Var4fEj2phHMGe5p8B1S" target="_blank" rel="noopener noreferrer"
+           class="w-full sm:w-auto px-6 py-3 rounded-xl bg-[#25D366] hover:bg-[#20bd5a] text-[#0D0F14] font-bold text-xs sm:text-sm transition active:scale-[0.98]">
+          Saluran WhatsApp &lt;\ZALLMA CODE/&gt;
+        </a>
+        <a href="mailto:admin@zallmacode.my.id"
+           class="w-full sm:w-auto px-6 py-3 rounded-xl bg-[#161922] hover:bg-[#1E2330] border border-[#2D3446] text-slate-200 font-semibold text-xs sm:text-sm transition">
+          admin@zallmacode.my.id
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================================== -->
+  <!-- FOOTER                                     -->
+  <!-- ========================================== -->
+  <footer class="border-t border-[#232836] py-6 px-4 text-center text-xs text-slate-500">
+    <p>&copy; 2026 <span class="text-slate-300 font-semibold">ShellBoost</span> by <span class="text-emerald-400 font-semibold">&lt;\ZALLMA CODE/&gt;</span>. Seluruh hak cipta dilindungi.</p>
+  </footer>
+
+</body>
+</html>
